@@ -1,0 +1,131 @@
+[2026-11-28 00:22:44,302: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-28 00:22:44,325: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-28 00:22:44,328: INFO: common: created directory at: artifacts]
+[2026-11-28 00:22:44,330: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-11-28 00:24:26,993: INFO: stage_01_data_ingestion: >>>>>> stage Data Ingestion stage started <<<<<<]
+[2026-11-28 00:24:26,996: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-28 00:24:26,998: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-28 00:24:27,003: INFO: common: created directory at: artifacts]
+[2026-11-28 00:24:27,006: INFO: common: created directory at: artifacts/data_ingestion]
+[2026-11-28 00:24:27,008: INFO: data_ingestion: Downloading data from https://drive.google.com/file/d/1z0mreUtRmR-P-magILsDR3T7M6IkGXtY/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2026-11-28 00:24:49,141: INFO: data_ingestion: Downloaded data from https://drive.google.com/file/d/1z0mreUtRmR-P-magILsDR3T7M6IkGXtY/view?usp=sharing into file artifacts/data_ingestion/data.zip]
+[2026-11-28 00:24:49,786: INFO: stage_01_data_ingestion: >>>>>> stage Data Ingestion stage completed <<<<<<
+
+x==========x]
+[2026-11-28 01:25:56,893: INFO: stage_02_prepare_base_model: *******************]
+[2026-11-28 01:25:56,893: INFO: stage_02_prepare_base_model: >>>>>> stage Prepare base model started <<<<<<]
+[2026-11-28 01:25:56,895: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-28 01:25:56,897: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-28 01:25:56,898: INFO: common: created directory at: artifacts]
+[2026-11-28 01:25:56,899: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-11-28 01:26:41,523: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-11-28 01:26:41,672: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-11-28 01:26:41,739: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-11-28 01:26:41,878: INFO: stage_02_prepare_base_model: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2026-11-28 15:14:18,216: INFO: stage_02_prepare_base_model: *******************]
+[2026-11-28 15:14:18,217: INFO: stage_02_prepare_base_model: >>>>>> stage Prepare base model started <<<<<<]
+[2026-11-28 15:14:18,219: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-28 15:14:18,223: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-28 15:14:18,224: INFO: common: created directory at: artifacts]
+[2026-11-28 15:14:18,225: INFO: common: created directory at: artifacts/prepare_base_model]
+[2026-11-28 15:14:18,810: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-11-28 15:14:18,940: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-11-28 15:14:18,960: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-11-28 15:14:19,074: INFO: stage_02_prepare_base_model: >>>>>> stage Prepare base model completed <<<<<<
+
+x==========x]
+[2026-11-28 15:16:58,887: INFO: stage_03_model_trainer: *******************]
+[2026-11-28 15:16:58,888: INFO: stage_03_model_trainer: >>>>>> stage Training started <<<<<<]
+[2026-11-28 15:16:58,890: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-28 15:16:58,892: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-28 15:16:58,893: INFO: common: created directory at: artifacts]
+[2026-11-28 15:16:58,894: INFO: common: created directory at: artifacts/training]
+[2026-11-28 15:16:59,245: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-11-28 15:16:59,250: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-11-28 15:17:00,424: ERROR: stage_03_model_trainer: Unknown variable: <Variable path=dense/kernel, shape=(25088, 2), dtype=float32>. This optimizer can only be called for the variables it was originally built with. When working with a new set of variables, you should recreate a new optimizer instance.]
+Traceback (most recent call last):
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\src\cnnClassifier\pipeline\stage_03_model_trainer.py", line 32, in <module>
+    obj.main()
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\src\cnnClassifier\pipeline\stage_03_model_trainer.py", line 23, in main
+    training.train()
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\src\cnnClassifier\components\model_trainer.py", line 82, in train
+    self.model.fit(
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\keras\src\utils\traceback_utils.py", line 122, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\keras\src\optimizers\base_optimizer.py", line 408, in _check_variables_are_known
+    raise ValueError(
+ValueError: Unknown variable: <Variable path=dense/kernel, shape=(25088, 2), dtype=float32>. This optimizer can only be called for the variables it was originally built with. When working with a new set of variables, you should recreate a new optimizer instance.
+[2026-11-28 15:22:02,440: INFO: stage_03_model_trainer: *******************]
+[2026-11-28 15:22:02,441: INFO: stage_03_model_trainer: >>>>>> stage Training started <<<<<<]
+[2026-11-28 15:22:02,442: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-28 15:22:02,443: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-28 15:22:02,443: INFO: common: created directory at: artifacts]
+[2026-11-28 15:22:02,444: INFO: common: created directory at: artifacts/training]
+[2026-11-28 15:22:02,670: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-11-28 15:22:35,717: WARNING: saving_api: You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-11-28 15:22:35,871: INFO: stage_03_model_trainer: >>>>>> stage Training completed <<<<<<
+
+x==========x]
+[2026-11-28 15:25:36,155: INFO: stage_04_model_evaluation: >>>>>> stage Evaluation stage started <<<<<<]
+[2026-11-28 15:25:36,156: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-28 15:25:36,157: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-28 15:25:36,157: INFO: common: created directory at: artifacts]
+[2026-11-28 15:25:36,390: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-11-28 15:25:36,392: WARNING: saving_utils: Compiled the loaded model, but the compiled metrics have yet to be built. `model.compile_metrics` will be empty until you train or evaluate the model.]
+[2026-11-28 15:25:43,868: INFO: common: json file saved at: scores.json]
+[2026-11-28 15:25:43,870: INFO: common: json file saved at: scores.json]
+[2026-11-28 15:25:43,870: INFO: stage_04_model_evaluation: >>>>>> stage Evaluation stage completed <<<<<<
+
+x==========x]
+[2026-11-29 00:29:09,358: INFO: stage_04_model_evaluation: >>>>>> stage Evaluation stage started <<<<<<]
+[2026-11-29 00:29:09,366: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-29 00:29:09,371: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-29 00:29:09,374: INFO: common: created directory at: artifacts]
+[2026-11-29 00:29:10,094: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-11-29 00:29:17,942: INFO: common: json file saved at: scores.json]
+[2026-11-29 00:29:18,049: ERROR: stage_04_model_evaluation: The filesystem tracking backend (e.g., './mlruns') is in maintenance mode and will not receive further updates. Please migrate to a database backend (e.g., 'sqlite:///mlflow.db') to access the latest MLflow features. The `mlflow migrate-filestore` tool migrates your existing data losslessly. See https://mlflow.org/docs/latest/self-hosting/migrate-from-file-store for migration guidance. If the filesystem backend is required for your workflow, set `MLFLOW_ALLOW_FILE_STORE=true` to opt out of this exception.]
+Traceback (most recent call last):
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\src\cnnClassifier\pipeline\stage_04_model_evaluation.py", line 35, in <module>
+    obj.main()
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\src\cnnClassifier\pipeline\stage_04_model_evaluation.py", line 26, in main
+    evaluation.log_into_mlflow()
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\src\cnnClassifier\components\model_evaluation_mlflow.py", line 86, in log_into_mlflow
+    with mlflow.start_run():
+         ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\mlflow\tracking\fluent.py", line 574, in start_run
+    client = MlflowClient()
+             ^^^^^^^^^^^^^^
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\mlflow\tracking\client.py", line 278, in __init__
+    self._tracking_client = TrackingServiceClient(final_tracking_uri)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\client.py", line 98, in __init__
+    self.store
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\client.py", line 102, in store
+    return utils._get_store(self.tracking_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\utils.py", line 266, in _get_store
+    return _tracking_store_registry.get_store(store_uri, artifact_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\registry.py", line 45, in get_store
+    return self._get_store_with_resolved_uri(resolved_store_uri, artifact_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\registry.py", line 56, in _get_store_with_resolved_uri
+    return builder(store_uri=resolved_store_uri, artifact_uri=artifact_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\utils.py", line 180, in _get_file_store
+    return FileStore(store_uri, store_uri)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Arpita Nayar\Documents\Chest-Cancer-Classification\.venv\Lib\site-packages\mlflow\store\tracking\file_store.py", line 254, in __init__
+    raise MlflowException(
+mlflow.exceptions.MlflowException: The filesystem tracking backend (e.g., './mlruns') is in maintenance mode and will not receive further updates. Please migrate to a database backend (e.g., 'sqlite:///mlflow.db') to access the latest MLflow features. The `mlflow migrate-filestore` tool migrates your existing data losslessly. See https://mlflow.org/docs/latest/self-hosting/migrate-from-file-store for migration guidance. If the filesystem backend is required for your workflow, set `MLFLOW_ALLOW_FILE_STORE=true` to opt out of this exception.
+[2026-11-29 00:36:03,250: INFO: stage_04_model_evaluation: >>>>>> stage Evaluation stage started <<<<<<]
+[2026-11-29 00:36:03,253: INFO: common: yaml file: config\config.yaml loaded successfully]
+[2026-11-29 00:36:03,255: INFO: common: yaml file: params.yaml loaded successfully]
+[2026-11-29 00:36:03,257: INFO: common: created directory at: artifacts]
+[2026-11-29 00:36:03,578: WARNING: config: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-11-29 00:36:09,896: INFO: common: json file saved at: scores.json]
+[2026-11-29 00:36:32,291: INFO: stage_04_model_evaluation: >>>>>> stage Evaluation stage completed <<<<<<
+
+x==========x]

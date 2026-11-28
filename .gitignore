@@ -1,0 +1,10 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+mlruns/
+mlflow.db
+.ipynb_checkpoints/
+artifacts/
+scores_backup.json
