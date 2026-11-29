@@ -77,7 +77,8 @@ class ConfigurationManager:
             params_epochs=params.EPOCHS,
             params_batch_size=params.BATCH_SIZE,
             params_is_augmentation=params.AUGMENTATION,
-            params_image_size=params.IMAGE_SIZE
+            params_image_size=params.IMAGE_SIZE,
+            params_learning_rate=params.LEARNING_RATE
         )
 
         return training_config
@@ -97,7 +98,8 @@ class ConfigurationManager:
             mlflow_uri="sqlite:///mlflow.db",
             all_params=dict(self.params),
             params_image_size=self.params.IMAGE_SIZE,
-            params_batch_size=self.params.BATCH_SIZE
+            params_batch_size=self.params.BATCH_SIZE,
+            params_learning_rate=self.params.LEARNING_RATE
         )
 
         return evaluation_config

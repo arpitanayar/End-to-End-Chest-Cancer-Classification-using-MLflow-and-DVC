@@ -16,7 +16,7 @@ class Evaluation:
     def _valid_generator(self):
 
         datagenerator_kwargs = dict(
-            rescale=1. / 255,
+            rescale=1.0 / 255,
             validation_split=0.20
         )
 
@@ -39,7 +39,7 @@ class Evaluation:
         )
 
     @staticmethod
-    def load_model(path: Path) -> tf.keras.Model:
+    def load_model(path: Path):
         return tf.keras.models.load_model(
             path,
             compile=False
@@ -50,7 +50,9 @@ class Evaluation:
         self.model = self.load_model(self.config.path_of_model)
 
         self.model.compile(
-            optimizer=tf.keras.optimizers.SGD(learning_rate=0.01),
+            optimizer=tf.keras.optimizers.SGD(
+                learning_rate=self.config.params_learning_rate
+            ),
             loss=tf.keras.losses.CategoricalCrossentropy(),
             metrics=["accuracy"]
         )
@@ -80,7 +82,6 @@ class Evaluation:
 
     def log_into_mlflow(self):
 
-        # Set local MLflow tracking location
         mlflow.set_tracking_uri(self.config.mlflow_uri)
 
         with mlflow.start_run():
