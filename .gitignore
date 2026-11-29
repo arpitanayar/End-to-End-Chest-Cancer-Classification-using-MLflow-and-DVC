@@ -8,3 +8,4 @@ mlflow.db
 .ipynb_checkpoints/
 artifacts/
 scores_backup.json
+static/uploads/

@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chest Cancer Classification</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            text-align: center;
+            padding: 40px 15px;
+        }
+
+        .container {
+            background: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #243b55;
+        }
+
+        input {
+            margin: 25px;
+        }
+
+        button {
+            background: #243b55;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #141e30;
+        }
+
+        .result {
+            margin-top: 25px;
+            padding: 20px;
+            background: #eef2ff;
+            border-radius: 8px;
+        }
+
+        img {
+            max-width: 100%;
+            max-height: 300px;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Chest Cancer Classification</h1>
+
+    <p>Upload a chest CT scan image for classification.</p>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        <input type="file"
+               name="file"
+               accept=".jpg,.jpeg,.png"
+               required>
+
+        <br>
+
+        <button type="submit">Predict</button>
+
+    </form>
+
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+
+    {% if result %}
+
+        <div class="result">
+
+            <h2>Prediction Result</h2>
+
+            <h3>{{ result | title }}</h3>
+
+            <p>Model confidence: {{ "%.2f"|format(confidence) }}%</p>
+
+            {% if image_path %}
+                <img src="{{ url_for('static', filename=image_path) }}"
+                     alt="Uploaded CT Scan">
+            {% endif %}
+
+        </div>
+
+    {% endif %}
+
+    <p style="color:gray; font-size:12px;">
+        Educational project only. This prediction is not a medical diagnosis.
+    </p>
+
+</div>
+
+</body>
+</html>
